@@ -1,0 +1,17 @@
+{
+  "all_features": [
+    "data_1_mean",
+    "data_2_mean",
+    "data_3_mean",
+    "data_5_mean",
+    "data_6_mean",
+    "data_7_mean",
+    "data_1_std",
+    "data_3_std",
+    "data_4_std",
+    "data_5_std",
+    "entropy",
+    "inter_arrival_mean",
+    "inter_arrival_std"
+  ]
+}
